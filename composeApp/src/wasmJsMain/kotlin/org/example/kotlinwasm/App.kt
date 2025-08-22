@@ -1,27 +1,16 @@
 package org.example.kotlinwasm
 
 import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeContentPadding
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextField
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
-import org.jetbrains.compose.resources.painterResource
-
-import kotlinwasmdemo.composeapp.generated.resources.Res
-import kotlinwasmdemo.composeapp.generated.resources.compose_multiplatform
-import org.jetbrains.skia.skottie.Logger
 import kotlin.time.measureTime
 
 fun test() {
@@ -44,6 +33,7 @@ fun isPrimeNumber(number: Int): Boolean {
 
 class Utility {
     companion object {
+
         fun checkIfPrime(number: Int): Boolean {
             if (number <= 1) return false
             for (i in 2 until number) {
